@@ -48,6 +48,10 @@
 >
 > **A.** Use a modern terminal emulator with truecolor and mouse support—such as Kitty, Alacritty, WezTerm, Ghostty, iTerm2 (macOS), or Windows Terminal (Windows).
 
+> **Q. What OS did you make this on?**
+> 
+> **A.** arch btw
+
 > **Q. I found a bug or have a feature idea. Where should I post it?**
 >
 > **A.** Open an issue on the [GitHub Issues](https://github.com/lrolot/obsi/issues) tab! Keep in mind `obsi` was vibe-coded with OpenCode, so bug reports and PRs are always welcome.
